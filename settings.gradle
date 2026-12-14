@@ -1,0 +1,2 @@
+rootProject.name = "AlgerianGame"
+include ':app'
