@@ -1,0 +1,6 @@
+{
+  "name": "الدار المهجورة",
+  "description": "لعبة رعب نفسي ثلاثية الأبعاد بالدارجة الجزائرية: استكشف المنزل الجزائري القديم والمقبرة، حل الألغاز، واهرب من الجن عبر خمسة فصول.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
